@@ -11,7 +11,7 @@ import google.generativeai as genai
 mixer.init()
 mixer.music.load("musica.mp3")
 
-genai.configure(api_key="AIzaSyAhifD6gwTUy_t6vd0wjaZnBhoNyVkZIMA")
+genai.configure(api_key="")
 
 with open("instructions.txt", "r") as file:
     instruction = file.read()  
